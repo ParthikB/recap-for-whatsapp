@@ -17,6 +17,8 @@ Give Claude an exported WhatsApp group chat and get a year-in-review PDF that th
 
 ## How to use it
 
+**Quickest way:** export your chat without media, attach it in Claude, and paste: "Follow the instructions in https://github.com/ParthikB/recap-for-whatsapp to make a recap PDF of my attached WhatsApp chat. Ask me which year first."
+
 1. In WhatsApp, open the group, choose **Export chat**, then **Without media**.
 2. Attach the .zip or .txt file in Claude and ask for a recap.
 3. Pick the year when Claude asks. You can also name topics or people to leave out.
