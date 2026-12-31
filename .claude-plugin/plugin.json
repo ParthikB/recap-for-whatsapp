@@ -1,0 +1,10 @@
+{
+  "name": "recap-for-whatsapp",
+  "displayName": "Recap for WhatsApp",
+  "version": "1.0.0",
+  "description": "Turns an exported WhatsApp group chat into a funny, warm year-in-review PDF, with a mascot and a page for every member, awards, a quiz and real statistics.",
+  "author": { "name": "ParthikB", "url": "https://github.com/parthikb" },
+  "repository": "https://github.com/parthikb/recap-for-whatsapp",
+  "license": "MIT",
+  "keywords": ["group chat", "year in review", "recap", "chat statistics", "pdf"]
+}

@@ -1,0 +1,41 @@
+/* 540 x 900 px phone pages. Flat colours only. Body text never below 17 px. */
+@page{size:540px 900px;margin:0}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Mukta,'Noto Sans','Noto Sans Devanagari','Noto Color Emoji',sans-serif;font-size:18px;line-height:1.32;font-weight:500;-webkit-print-color-adjust:exact}
+.pg{width:540px;height:900px;padding:30px 28px 28px;position:relative;overflow:hidden;break-after:page;display:flex;flex-direction:column;justify-content:space-between;gap:12px}
+.pg:last-child{break-after:auto}
+.sk,h1,h2{font-family:Shrikhand,serif;font-weight:400}
+h1{font-size:43px;line-height:1.02;text-wrap:balance}h2{font-size:27px;line-height:1.1}h3{font-size:19px;font-weight:800;line-height:1.2}
+svg{display:block;flex:none}b{font-weight:800}p,li{text-wrap:pretty}ul,ol{padding-left:22px}
+.lb{font-size:18px;display:block}.qt{font-family:Shrikhand,serif;font-size:29px;line-height:1.12;margin:3px 0 4px;text-wrap:balance}
+.box{border:4px solid #3A0A22;border-radius:18px;padding:13px 18px}.dark .box{border-color:#fff}
+.box.ink{background:#3A0A22;color:#fff}.box.ink .lb{color:#FFC531}
+.row{display:flex;gap:16px;align-items:center}.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}.big{font-size:52px;line-height:1.1;display:block}
+/* cover: place the cast with absolute positions, headline below the ground line */
+.abs{position:absolute}
+/* months */
+.mon{list-style:none;padding:0;display:grid;gap:7px}.mon li{display:grid;grid-template-columns:96px 1fr;gap:8px;line-height:1.25}
+/* timeline: <div class="tl"><div class="ti"><b>20 Jun</b><i></i><p>...</p></div></div> */
+.tl{position:relative;display:grid;gap:17px;font-size:19px}.tl:before{content:'';position:absolute;left:79px;top:10px;bottom:20px;width:5px;background:#3A0A22}
+.ti{display:grid;grid-template-columns:62px 28px 1fr;gap:6px;position:relative;line-height:1.26}.ti b{text-align:right;white-space:nowrap}
+.ti i{width:21px;height:21px;border-radius:50%;background:#FFC531;border:4px solid #3A0A22;margin:1px 0 0 3px}
+/* plans: <div class="pln"><div><b>name</b><p>...</p></div><span class="stamp">verdict</span></div> */
+.pls{display:grid;gap:11px}.pln{background:#fff;color:#3A0A22;border:4px solid #3A0A22;border-radius:16px;padding:10px 14px;display:grid;grid-template-columns:1fr 122px;gap:12px;align-items:center;line-height:1.24}
+.pln b{font-size:19px}.pln p{font-size:17px}.stamp{border:4px solid currentColor;border-radius:10px;font-weight:800;font-size:18px;text-align:center;padding:7px 4px;line-height:1.1;transform:rotate(-4deg)}
+/* words: big counts, then one giveaway word per member (head, word, note) */
+.ws{border-bottom:4px solid currentColor;padding-bottom:14px}.ws div{display:flex;align-items:baseline;justify-content:space-between;line-height:.98}
+.gv{display:grid;gap:6px}.gv>div{display:grid;grid-template-columns:58px 96px 1fr;gap:12px;align-items:center;line-height:1.22}.gv .sk{font-size:27px;overflow-wrap:anywhere}
+/* members */
+.role{font-size:27px;font-weight:700;margin-top:4px}.mrow{display:flex;justify-content:space-between;align-items:center;margin:-4px 0}
+.ani{width:196px;height:196px;border-radius:50%;background:#fff;border:5px solid #3A0A22;display:grid;place-items:center;flex:none}
+.st{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.st div{background:#fff;color:#3A0A22;border:4px solid #3A0A22;border-radius:14px;padding:8px 10px 10px}
+.st .sk{font-size:35px;line-height:1.15;color:#D81E5B}.st p{font-size:17px;line-height:1.18}.mq .qt{font-size:31px}
+/* flags: <div class="fr">head<div><h3>Name: award</h3><p>flag(PINK) roast</p><p>flag(GREEN) compliment</p></div></div> */
+.fl{flex:1;display:flex;flex-direction:column;justify-content:space-between;margin-top:6px}.fr{display:flex;gap:14px;align-items:center;border-top:4px solid #3A0A22;padding-top:10px;flex:1}
+.fr p{line-height:1.22;margin-top:4px;padding-left:28px;position:relative;font-size:17.5px}.fr .flag{position:absolute;left:0;top:0}.fr h3{font-size:20px}
+/* moments, quiz, letter */
+.tight h1{font-size:40px}.tight .box{padding:10px 16px}.mo{display:grid;grid-template-columns:1fr 1fr;gap:11px}
+.mo>div{background:#fff;border:4px solid #3A0A22;border-radius:14px;padding:9px 12px;line-height:1.22;font-size:17px}.dt{color:#D81E5B}.gn{font-size:17px;line-height:1.24;display:grid;gap:4px}
+.qz{display:grid;gap:5px;font-size:20px;font-weight:600}.ans{transform:rotate(180deg);font-size:17px;text-align:center;font-weight:600}
+.pd{display:grid;gap:7px;margin-top:7px}.pd p{display:flex;align-items:baseline;gap:7px;white-space:nowrap}.pd u{flex:1;border-bottom:3px solid currentColor;text-decoration:none}
+.let{font-size:19px}.le{display:grid;gap:9px}.le>div{display:flex;gap:12px;align-items:center;line-height:1.25}
